@@ -1,0 +1,5 @@
+Model,Task,Metric,Score
+Linear Regression (Baseline),Satisfaction Score,R²,-0.0469
+Random Forest Regressor,Satisfaction Score,R²,-0.0862
+Logistic Regression (Baseline),Repeat Visit,Accuracy,0.6625
+Random Forest Classifier,Repeat Visit,Accuracy,0.6188
